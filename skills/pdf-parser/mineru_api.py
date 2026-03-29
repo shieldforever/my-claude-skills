@@ -29,7 +29,7 @@ DEFAULT_ENABLE_TABLE = True
 DEFAULT_IS_OCR = False
 
 # 跨平台输出目录
-BASE_DIR = os.path.join("E:", "Research", "Obsidian Note Space", "Research", "Parsed_Papers")
+BASE_DIR = Path("E:") / "Research" / "Obsidian Note Space" / "Research" / "Parsed_Papers"
 
 def sanitize_name(name: str) -> str:
     """
