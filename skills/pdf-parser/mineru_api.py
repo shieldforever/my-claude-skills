@@ -17,9 +17,6 @@ import json
 import re
 from pathlib import Path
 
-# Token 从环境变量 MINERU_TOKEN 获取
-# Windows: set MINERU_TOKEN=xxx
-# macOS/Linux: export MINERU_TOKEN=xxx
 TOKEN = os.environ.get("MINERU_TOKEN", "")
 
 DEFAULT_MODEL = "vlm"
