@@ -1,0 +1,22 @@
+{
+  "name": "my-claude-skills",
+  "owner": {
+    "name": "Haomin Li",
+    "email": "haominli@sjtu.edu.cn"
+  },
+  "metadata": {
+    "description": "My Claude agent skills",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "my-claude-paper-skills",
+      "description": "For Read Papers",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/pdf-parser"
+      ]
+    }
+  ]
+}
